@@ -1,0 +1,13 @@
+BasedOnStyle: Google
+IndentWidth: 2
+ColumnLimit: 80
+PenaltyExcessCharacter: 1
+PenaltyBreakAssignment: 20
+PenaltyBreakOpenParenthesis: 21
+AllowShortFunctionsOnASingleLine:  Empty
+NamespaceIndentation: None
+AccessModifierOffset: -2
+IndentCaseLabels: true
+IndentCaseBlocks: true
+QualifierAlignment: Left
+PointerAlignment: Right
